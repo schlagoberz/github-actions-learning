@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AwesomeCalculator.Tests/AwesomeCalculator.Tests.csproj" />
+  <Project Path="AwesomeCalculator/AwesomeCalculator.csproj" />
+</Solution>
