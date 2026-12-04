@@ -18,18 +18,20 @@ jobs:
       - run: |
           dotnet tool restore
           dotnet csharpier check .
+
   scan_leaked_secrets:
-    name: gitleaks
+    needs: check_formatting
+    name: Detect leaked Secrets
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - uses: gitleaks/gitleaks-action@v3
-  build_and_test:
-    needs: check_formatting
-    runs-on: ubuntu-latest
 
+  build_and_test:
+    needs: scan_leaked_secrets
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - name: Setup .NET
