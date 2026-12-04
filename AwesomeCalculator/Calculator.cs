@@ -12,4 +12,6 @@ public class Calculator
     {
         return a / b;
     }
+
+    public static double Power(double a, double b) => Math.Pow(a, b);
 }
