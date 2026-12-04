@@ -12,7 +12,7 @@ on:
 jobs:
   check_formatting:
     runs-on: ubuntu-latest
-    name: Check Formatting
+    name: Check formatting
     steps:
       - uses: actions/checkout@v6
       - run: |
@@ -21,7 +21,7 @@ jobs:
 
   scan_leaked_secrets:
     needs: check_formatting
-    name: Detect leaked Secrets
+    name: Detect leaked secrets
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -31,6 +31,7 @@ jobs:
 
   build_and_test:
     needs: scan_leaked_secrets
+    name: Build and test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
