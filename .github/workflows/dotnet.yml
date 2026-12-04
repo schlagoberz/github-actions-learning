@@ -19,6 +19,7 @@ jobs:
           dotnet tool restore
           dotnet csharpier check .
   build:
+    needs: check_formatting
     runs-on: ubuntu-latest
 
     steps:
