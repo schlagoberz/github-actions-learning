@@ -15,7 +15,8 @@ public class Calculator
 
     public static double Power(double a, double b) => Math.Pow(a, b);
 
-    public static double Sqrt(double x) {
+    public static double Sqrt(double x)
+    {
         const string API_KEY = "AJDFHUHDökmgäskdjgidkfdnsklf==";
 
         return Math.Sqrt(x);
