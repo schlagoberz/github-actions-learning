@@ -17,7 +17,7 @@ public class Calculator
 
     public static double Sqrt(double x)
     {
-        const string API_KEY = "AJDFHUHDökmgäskdjgidkfdnsklf==";
+        const string API_KEY = "AJDFHUHDokmgaskdjgidkfdnsklf==";
 
         return Math.Sqrt(x);
     }
